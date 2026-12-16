@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты — Aura Beauty</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #fff8f6; color: #333; }
+        header { background: #c9788a; padding: 15px 30px; }
+        header a { color: white; text-decoration: none; margin-right: 15px; }
+        .logo { font-size: 22px; font-weight: bold; color: white; }
+        main { max-width: 900px; margin: 0 auto; padding: 20px; }
+        h1 { color: #a85a6d; }
+        .card { background: white; border: 1px solid #eedddd; border-radius: 10px; padding: 15px; margin-bottom: 15px; }
+        .button { background: #c9788a; color: white; padding: 10px 20px; text-decoration: none; border-radius: 20px; display: inline-block; }
+        footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+        label { display: block; font-weight: bold; margin-bottom: 4px; }
+        input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 6px; }
+        button { border: none; cursor: pointer; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="logo">Aura Beauty</span>
+        &nbsp;&nbsp;
+        <a href="/blog/index">Главная</a>
+        <a href="/blog/service">Процесс</a>
+        <a href="/blog/services">Услуги</a>
+        <a href="/blog/about">О нас</a>
+        <a href="/blog/prices">Цены</a>
+        <a href="/blog/gallery">Галерея</a>
+        <a href="/blog/reviews">Отзывы</a>
+        <a href="/blog/contacts">Контакты</a>
+        <a href="/blog/profile">Профиль</a>
+        <a href="/blog/login">Логин</a>
+    </header>
+
+    <main>
+        <h1>Контакты</h1>
+
+        <div class="card">
+            <p><b>Адрес:</b> г. Астана, ул. Достык 10, кабинет 5</p>
+            <p><b>Телефон:</b> +7 700 000 00 00</p>
+            <p><b>Часы работы:</b> Пн–Сб, 10:00–20:00</p>
+            <p><b>Instagram:</b> @aura.beauty</p>
+        </div>
+
+        <h2>Запись на приём</h2>
+        <form action="#">
+            <p>
+                <label>Имя</label>
+                <input type="text" name="name" placeholder="Айгерим">
+            </p>
+            <p>
+                <label>Телефон</label>
+                <input type="tel" name="phone" placeholder="+7 700 000 00 00">
+            </p>
+            <p>
+                <label>Услуга</label>
+                <select name="service">
+                <option>Чистка лица</option>
+                <option>Пилинг</option>
+                <option>Мезотерапия</option>
+                <option>Биоревитализация</option>
+                <option>Массаж лица</option>
+                <option>Альгинатная маска</option>
+                </select>
+            </p>
+            <p>
+                <label>Дата</label>
+                <input type="date" name="date">
+            </p>
+            <p>
+                <label>Комментарий</label>
+                <textarea name="comment" rows="4"></textarea>
+            </p>
+            <button class="button" type="submit">Отправить заявку</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>г. Астана, ул. Достык 10 | +7 700 000 00 00 | Пн–Сб 10:00–20:00</p>
+        <p>© 2026 Aura Beauty</p>
+    </footer>
+
+</body>
+</html>
